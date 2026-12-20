@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gptenv/gltf-delivery-studio",
+  "title": "glTF Delivery Studio",
+  "description": "Inspect glTF assets, compare versions and review delivery budgets.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/gptenv/gltf-delivery-studio",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gltf-delivery-studio.pages.dev/mcp"
+    }
+  ]
+}

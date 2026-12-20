@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "gltf-delivery-studio",
+  "version": "1.0.0",
+  "description": "Inspect 3D asset deliveries.",
+  "author": {
+    "name": "gptenv"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/gptenv/gltf-delivery-studio",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "glTF Delivery Studio",
+        "shortDescription": "Review 3D assets",
+        "longDescription": "Inspect glTF assets, compare versions and review delivery budgets.",
+        "developerName": "gptenv",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "Review this glTF asset for web delivery.",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}
